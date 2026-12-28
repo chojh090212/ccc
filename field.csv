@@ -1,0 +1,4 @@
+point,latitude_approx,longitude_approx,east_from_A_m,north_from_A_m
+A,37.256,127.079,0,0
+B,37.252,127.078,-68,-452
+C,37.256,127.078,-119,-64
